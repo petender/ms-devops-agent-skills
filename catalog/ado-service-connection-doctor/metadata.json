@@ -1,0 +1,13 @@
+{
+  "name": "Azure DevOps Service Connection Doctor",
+  "description": "Diagnose existing Azure DevOps service connection failures by separating pipeline authorization, identity health, and target-resource permissions.",
+  "category": "security",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure DevOps", "Azure"],
+  "tags": ["azure-devops", "azure", "service-connections", "rbac"],
+  "level": "advanced",
+  "estimatedMinutes": 40,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

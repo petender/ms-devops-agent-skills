@@ -1,0 +1,13 @@
+{
+  "name": "Azure DevOps Variable Group Dependency Mapper",
+  "description": "Map existing Azure DevOps variable groups to pipeline and template consumers while preserving secret boundaries and marking unresolved runtime references.",
+  "category": "ci",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure DevOps"],
+  "tags": ["azure-devops", "variable-groups", "templates", "dependencies"],
+  "level": "advanced",
+  "estimatedMinutes": 45,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

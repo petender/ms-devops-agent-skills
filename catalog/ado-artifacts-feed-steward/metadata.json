@@ -1,0 +1,13 @@
+{
+  "name": "Azure DevOps Artifacts Feed Steward",
+  "description": "Review existing Azure Artifacts feed access, upstream sources, and retention against package consumers and recovery windows before approved cleanup.",
+  "category": "ci",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure DevOps", "Azure Artifacts"],
+  "tags": ["azure-devops", "artifacts", "package-feeds", "retention"],
+  "level": "advanced",
+  "estimatedMinutes": 45,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

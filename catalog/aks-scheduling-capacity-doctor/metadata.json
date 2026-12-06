@@ -1,0 +1,13 @@
+{
+  "name": "AKS Scheduling Capacity Doctor",
+  "description": "Diagnose pending AKS pods through scheduling events, resource requests, placement constraints, and autoscaler or node-pool capacity limits.",
+  "category": "k8s",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "AKS", "kubectl", "Azure Monitor"],
+  "tags": ["azure", "aks", "scheduling", "autoscaler", "capacity"],
+  "level": "intermediate",
+  "estimatedMinutes": 40,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

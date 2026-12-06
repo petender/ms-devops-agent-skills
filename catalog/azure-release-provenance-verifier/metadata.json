@@ -1,0 +1,13 @@
+{
+  "name": "Azure Release Provenance Verifier",
+  "description": "Verify the deployed Azure artifact identity against build, commit, tests, and environment approvals while explicitly reporting missing provenance links.",
+  "category": "release",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "Azure Container Registry", "Azure DevOps", "GitHub", "GitHub Actions"],
+  "tags": ["azure", "provenance", "artifact-digest", "build", "release"],
+  "level": "advanced",
+  "estimatedMinutes": 45,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

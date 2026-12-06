@@ -1,0 +1,13 @@
+{
+  "name": "Azure Ephemeral Environment Lifecycle",
+  "description": "Coordinate isolated Azure pull-request environments with exact ownership, TTL, budgets, approved pipelines, and race-safe teardown gates.",
+  "category": "iac",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "Azure DevOps", "GitHub", "GitHub Actions", "Bicep", "Terraform"],
+  "tags": ["azure", "ephemeral-environment", "pull-request", "ttl", "lifecycle"],
+  "level": "advanced",
+  "estimatedMinutes": 60,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

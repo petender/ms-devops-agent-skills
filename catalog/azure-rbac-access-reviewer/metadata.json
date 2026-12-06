@@ -1,0 +1,13 @@
+{
+  "name": "Azure RBAC Access Reviewer",
+  "description": "Review Azure role assignments with inheritance, group membership, PIM, conditions, and owner evidence to propose defensible least-privilege changes.",
+  "category": "security",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "Microsoft Entra ID", "Azure RBAC"],
+  "tags": ["azure", "rbac", "access-review", "least-privilege", "pim"],
+  "level": "advanced",
+  "estimatedMinutes": 50,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

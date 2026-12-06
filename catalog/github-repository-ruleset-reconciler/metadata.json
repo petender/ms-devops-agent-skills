@@ -1,0 +1,13 @@
+{
+  "name": "GitHub Repository Ruleset Reconciler",
+  "description": "Reconcile existing GitHub rulesets and branch protections against a baseline, including overlapping scope, bypass actors, and plan-dependent enforcement modes.",
+  "category": "security",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["GitHub", "GitHub CLI"],
+  "tags": ["github", "rulesets", "branch-protection", "policy"],
+  "level": "advanced",
+  "estimatedMinutes": 45,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

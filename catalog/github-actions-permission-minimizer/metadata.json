@@ -1,0 +1,13 @@
+{
+  "name": "GitHub Actions Permission Minimizer",
+  "description": "Review existing GitHub Actions token permissions, secret exposure, and action pinning to propose tested least-privilege changes without adding new security scans.",
+  "category": "security",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["GitHub", "GitHub Actions", "GitHub CLI"],
+  "tags": ["github", "github-actions", "permissions", "secrets", "action-pinning"],
+  "level": "advanced",
+  "estimatedMinutes": 45,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

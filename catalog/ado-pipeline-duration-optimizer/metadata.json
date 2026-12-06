@@ -1,0 +1,13 @@
+{
+  "name": "Azure DevOps Pipeline Duration Optimizer",
+  "description": "Use comparable Azure DevOps run timings to identify critical-path and cache bottlenecks, propose bounded improvements, and measure verified before-and-after results.",
+  "category": "ci",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure DevOps"],
+  "tags": ["azure-devops", "performance", "critical-path", "caching"],
+  "level": "advanced",
+  "estimatedMinutes": 60,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

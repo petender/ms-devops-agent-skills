@@ -1,0 +1,30 @@
+{
+  "name": "Pipeline Skill Invoker",
+  "description": "Invoke AI skills from CI/CD pipelines using GitHub Models API or Copilot CLI. Automate DevOps tasks with AI-powered validation, generation, and analysis in GitHub Actions and Azure DevOps.",
+  "category": "ci",
+  "platforms": [
+    "GitHub Copilot",
+    "Claude",
+    "Copilot CLI",
+    "Copilot Cloud Agent"
+  ],
+  "tools": [
+    "Azure DevOps",
+    "GitHub Actions",
+    "GitHub Models",
+    "Copilot CLI"
+  ],
+  "tags": [
+    "ci",
+    "github-actions",
+    "azure-devops",
+    "automation",
+    "github-models",
+    "copilot-cli"
+  ],
+  "author": "DevOps Agent Skills Team",
+  "version": "1.0.0",
+  "level": "intermediate",
+  "estimatedMinutes": 30,
+  "collections": []
+}

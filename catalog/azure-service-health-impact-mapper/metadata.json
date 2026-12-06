@@ -1,0 +1,13 @@
+{
+  "name": "Azure Service Health Impact Mapper",
+  "description": "Map Azure Service Health events to actual subscription, regional, and service inventory while distinguishing advisories from confirmed workload outages.",
+  "category": "ir",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "Azure Service Health", "Azure Resource Health", "Azure Monitor"],
+  "tags": ["azure", "service-health", "resource-health", "impact", "incident"],
+  "level": "intermediate",
+  "estimatedMinutes": 35,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

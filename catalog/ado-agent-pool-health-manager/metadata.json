@@ -1,0 +1,13 @@
+{
+  "name": "Azure DevOps Agent Pool Health Manager",
+  "description": "Diagnose offline Azure DevOps agents, capability mismatches, and queue pressure while planning approved maintenance that drains active work safely.",
+  "category": "ci",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure DevOps"],
+  "tags": ["azure-devops", "agents", "capacity", "maintenance"],
+  "level": "advanced",
+  "estimatedMinutes": 45,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}
