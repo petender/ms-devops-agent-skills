@@ -1,0 +1,13 @@
+{
+  "name": "Azure DevOps Deployment Approval Blocker Resolver",
+  "description": "Explain why an existing Azure DevOps deployment is waiting on approvals or resource checks and route evidence to the authorized owner without bypassing gates.",
+  "category": "release",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure DevOps"],
+  "tags": ["azure-devops", "approvals", "resource-checks", "deployments"],
+  "level": "intermediate",
+  "estimatedMinutes": 30,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

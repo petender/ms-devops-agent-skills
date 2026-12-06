@@ -10,6 +10,10 @@ Each skill ships as a single portable `SKILL.md` — name + description in YAML 
 
 The site is inspired by [microsoft/cat-agent-skills](https://github.com/microsoft/cat-agent-skills), rebuilt around DevOps tasks — Azure DevOps, GitHub Actions, Bicep, Terraform, Docker, Kubernetes/AKS, observability, DevSecOps, release, incident response, FinOps — with a **trainer view** so instructors get a lesson plan for every skill.
 
+The catalog includes operational skills for Azure DevOps, GitHub, and Azure: failed-run investigation, runner maintenance, access reviews, policy reconciliation, backup and restore assurance, release evidence, and resource lifecycle management. These complement the authoring scenarios rather than replace them. Each operational skill defines its inputs, evidence, approval boundaries, verification steps, and a worked example, with matching trainer notes.
+
+Skills use one primary category and tags for secondary topics and product discovery. The metadata `platforms` field identifies compatible agent clients; product names such as `Azure DevOps`, `GitHub`, and `Azure` belong in `tools` and tags. Start operational workflows read-only; require explicit approval for changes to production, access, retention, or resource lifecycles.
+
 Built with [Astro](https://astro.build/) + [Tailwind CSS](https://tailwindcss.com/), deployed as a static site to GitHub Pages.
 
 ## Live site

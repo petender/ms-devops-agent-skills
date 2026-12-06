@@ -1,0 +1,13 @@
+{
+  "name": "GitHub Runner Fleet Steward",
+  "description": "Review existing GitHub self-hosted runner health, groups, labels, updates, and trust isolation while planning maintenance that preserves active jobs.",
+  "category": "ci",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["GitHub", "GitHub Actions", "GitHub CLI"],
+  "tags": ["github", "github-actions", "self-hosted-runners", "isolation", "maintenance"],
+  "level": "advanced",
+  "estimatedMinutes": 45,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Azure IaC Drift Investigator",
+  "description": "Trace Azure drift to authoritative Bicep or Terraform configuration, state, and deployment evidence across Azure DevOps or GitHub before reconciliation.",
+  "category": "iac",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "Azure DevOps", "GitHub", "Bicep", "Terraform"],
+  "tags": ["azure", "iac", "drift", "terraform", "bicep"],
+  "level": "advanced",
+  "estimatedMinutes": 55,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

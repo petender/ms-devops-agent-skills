@@ -1,0 +1,13 @@
+{
+  "name": "Azure Log Analytics Spend Investigator",
+  "description": "Attribute Log Analytics spend to observed table ingestion, sources, retention, and pricing plans while preserving compliance and detection requirements.",
+  "category": "finops",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "Azure Monitor", "Log Analytics", "Cost Management"],
+  "tags": ["azure", "log-analytics", "ingestion", "retention", "cost"],
+  "level": "advanced",
+  "estimatedMinutes": 50,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

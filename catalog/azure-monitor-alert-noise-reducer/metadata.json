@@ -1,0 +1,13 @@
+{
+  "name": "Azure Monitor Alert Noise Reducer",
+  "description": "Analyze Azure Monitor rule history, incident correlation, and resolution behavior to propose measurable noise reductions without hiding real incidents.",
+  "category": "obs",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "Azure Monitor", "Log Analytics"],
+  "tags": ["azure", "alerts", "noise-reduction", "incident-correlation", "monitoring"],
+  "level": "advanced",
+  "estimatedMinutes": 50,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

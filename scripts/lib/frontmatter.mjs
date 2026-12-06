@@ -13,6 +13,7 @@
  * @returns {{ data: Record<string, any>, body: string }}
  */
 export function parseFrontmatter(raw) {
+  raw = raw.replace(/\r\n?/g, '\n');
   const m = raw.match(/^---\s*\n([\s\S]*?)\n---\s*\n?/);
   if (!m) return { data: {}, body: raw };
   const yaml = m[1];

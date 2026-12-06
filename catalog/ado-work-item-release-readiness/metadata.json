@@ -1,0 +1,13 @@
+{
+  "name": "Azure DevOps Work Item Release Readiness",
+  "description": "Review only a chosen Azure DevOps release backlog for stale ownership, broken hierarchy, likely duplicates, and missing acceptance criteria with evidence-linked suggestions.",
+  "category": "release",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure DevOps"],
+  "tags": ["azure-devops", "work-items", "release-readiness", "backlog"],
+  "level": "intermediate",
+  "estimatedMinutes": 35,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

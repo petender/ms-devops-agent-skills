@@ -1,0 +1,13 @@
+{
+  "name": "Azure Restore Drill Orchestrator",
+  "description": "Plan and coordinate approved isolated Azure restore drills with service-specific recovery support, measured RPO/RTO, and application validation.",
+  "category": "ir",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "Azure Backup", "Azure DevOps", "GitHub"],
+  "tags": ["azure", "restore-drill", "rpo", "rto", "disaster-recovery"],
+  "level": "advanced",
+  "estimatedMinutes": 90,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

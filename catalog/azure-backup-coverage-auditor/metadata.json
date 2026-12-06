@@ -1,0 +1,13 @@
+{
+  "name": "Azure Backup Coverage Auditor",
+  "description": "Compare Azure workload inventory with backup protection, job history, retention, and recovery goals to identify evidence-backed coverage gaps.",
+  "category": "ir",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "Azure Backup"],
+  "tags": ["azure", "backup", "coverage", "retention", "recovery"],
+  "level": "intermediate",
+  "estimatedMinutes": 45,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Azure DevOps Release Evidence Collector",
+  "description": "Assemble a scoped Azure DevOps release audit pack linking commits, work items, tests, approvals, and artifacts while exposing incomplete or unverifiable evidence.",
+  "category": "release",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure DevOps"],
+  "tags": ["azure-devops", "release-evidence", "audit", "traceability"],
+  "level": "intermediate",
+  "estimatedMinutes": 45,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Azure Private Endpoint DNS Doctor",
+  "description": "Diagnose private endpoint connectivity by correlating client-network DNS answers, endpoint approval, private DNS links, and routing evidence.",
+  "category": "ir",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "Azure Private Link", "Azure DNS"],
+  "tags": ["azure", "private-endpoint", "dns", "networking"],
+  "level": "advanced",
+  "estimatedMinutes": 40,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

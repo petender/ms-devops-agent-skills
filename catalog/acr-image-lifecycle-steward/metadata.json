@@ -1,0 +1,13 @@
+{
+  "name": "ACR Image Lifecycle Steward",
+  "description": "Build a digest-based Azure Container Registry retention and cleanup proposal that protects deployed, rollback, shared, and unverified image consumers.",
+  "category": "container",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "Azure Container Registry", "AKS", "GitHub Actions", "Azure DevOps"],
+  "tags": ["azure", "acr", "image-digest", "retention", "cleanup"],
+  "level": "advanced",
+  "estimatedMinutes": 50,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

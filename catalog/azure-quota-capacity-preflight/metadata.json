@@ -1,0 +1,13 @@
+{
+  "name": "Azure Quota and Capacity Preflight",
+  "description": "Calculate regional and SKU quota headroom for Azure deployments, including surge and replacement overlap, while separating quota from physical capacity.",
+  "category": "iac",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "Azure Quotas", "Bicep", "Terraform"],
+  "tags": ["azure", "quota", "capacity", "deployment", "preflight"],
+  "level": "intermediate",
+  "estimatedMinutes": 35,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

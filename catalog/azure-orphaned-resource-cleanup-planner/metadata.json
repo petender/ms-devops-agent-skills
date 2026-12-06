@@ -1,0 +1,13 @@
+{
+  "name": "Azure Orphaned Resource Cleanup Planner",
+  "description": "Build dependency-safe Azure retirement plans with owner evidence, recovery safeguards, exact-ID approval, and post-change verification.",
+  "category": "finops",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "Azure Monitor", "Azure Backup", "Azure DevOps", "GitHub"],
+  "tags": ["azure", "orphaned-resources", "retirement", "dependencies", "cleanup"],
+  "level": "advanced",
+  "estimatedMinutes": 60,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

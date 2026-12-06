@@ -294,20 +294,6 @@ For easier integration, use the provided helper scripts:
     --output workflow.yml
 ```
 
-## Available Skills for Pipeline Invocation
-
-| Skill | Use Case | Example Pipeline Task |
-|-------|----------|----------------------|
-| `ado-pipeline-author` | Validate/generate ADO YAML | Gate PRs that modify pipelines |
-| `gha-workflow-author` | Validate/generate GitHub Actions | Auto-generate workflows from templates |
-| `bicep-module-generator` | Generate/review Bicep | IaC validation and generation |
-| `terraform-module-reviewer` | Review Terraform | Security and best practice checks |
-| `dockerfile-hardener` | Harden Dockerfile | Container security gate |
-| `devsecops-preflight` | Security scanning | Pre-deployment security checks |
-| `helm-chart-scaffold` | Generate Helm charts | Auto-create charts from app specs |
-| `k8s-manifest-author` | Generate K8s manifests | Deploy config generation |
-| `observability-wiring` | Add monitoring | Auto-instrument apps |
-
 ## Best Practices
 
 1. **Cache skill content**: Read SKILL.md once, reuse across steps

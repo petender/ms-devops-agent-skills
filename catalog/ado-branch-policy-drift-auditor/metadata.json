@@ -1,0 +1,13 @@
+{
+  "name": "Azure DevOps Branch Policy Drift Auditor",
+  "description": "Compare existing Azure DevOps branch policies with an approved baseline to expose review, build-validation, scope, and bypass-permission drift.",
+  "category": "security",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure DevOps"],
+  "tags": ["azure-devops", "branch-policies", "reviews", "drift"],
+  "level": "advanced",
+  "estimatedMinutes": 40,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

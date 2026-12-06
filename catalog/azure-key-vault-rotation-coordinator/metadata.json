@@ -1,0 +1,13 @@
+{
+  "name": "Azure Key Vault Rotation Coordinator",
+  "description": "Coordinate approved Key Vault credential rotation by mapping consumers, validating service-specific overlap, and testing staged reload and recovery.",
+  "category": "security",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "Azure Key Vault", "Azure DevOps", "GitHub Actions"],
+  "tags": ["azure", "key-vault", "rotation", "credentials", "consumer-mapping"],
+  "level": "advanced",
+  "estimatedMinutes": 60,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "GitHub App Access Reviewer",
+  "description": "Review installed GitHub Apps by granted permissions, selected repositories, ownership, and observed usage to propose approved access changes without assuming inactivity means redundancy.",
+  "category": "security",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["GitHub", "GitHub CLI"],
+  "tags": ["github", "github-apps", "access-review", "least-privilege"],
+  "level": "advanced",
+  "estimatedMinutes": 45,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

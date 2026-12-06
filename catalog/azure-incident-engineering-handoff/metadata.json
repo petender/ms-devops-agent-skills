@@ -1,0 +1,13 @@
+{
+  "name": "Azure Incident Engineering Handoff",
+  "description": "Translate Azure incident evidence into owner-confirmed Azure DevOps work items or GitHub issues with timelines, safe repro steps, and duplicate controls.",
+  "category": "ir",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "Azure Monitor", "Azure DevOps", "GitHub"],
+  "tags": ["azure", "incident", "engineering-handoff", "work-items", "evidence"],
+  "level": "intermediate",
+  "estimatedMinutes": 40,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

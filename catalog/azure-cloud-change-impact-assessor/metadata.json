@@ -1,0 +1,13 @@
+{
+  "name": "Azure Cloud Change Impact Assessor",
+  "description": "Assess Azure PR change impact from fresh scoped plans or what-if evidence, dependencies, replacement risk, permissions, and service-owner validation.",
+  "category": "iac",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "Azure DevOps", "GitHub", "Bicep", "Terraform"],
+  "tags": ["azure", "change-impact", "what-if", "terraform-plan", "dependencies"],
+  "level": "advanced",
+  "estimatedMinutes": 50,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

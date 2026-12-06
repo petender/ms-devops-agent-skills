@@ -1,0 +1,13 @@
+{
+  "name": "GitHub Deployment Environment Auditor",
+  "description": "Audit existing GitHub deployment environments for reviewers, branch restrictions, secret metadata, and protection availability without redesigning deployment strategy.",
+  "category": "release",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["GitHub", "GitHub Actions", "GitHub CLI"],
+  "tags": ["github", "github-actions", "environments", "approvals", "release-controls"],
+  "level": "advanced",
+  "estimatedMinutes": 40,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "GitHub Repository CI and Security Baseline Check",
+  "description": "Check onboarding readiness of an existing GitHub repository's CI, security settings, team access, and CODEOWNERS against a baseline while routing YAML authoring elsewhere.",
+  "category": "ci",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["GitHub", "GitHub Actions", "GitHub CLI"],
+  "tags": ["github", "github-actions", "onboarding", "ci-baseline", "security-settings"],
+  "level": "intermediate",
+  "estimatedMinutes": 40,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

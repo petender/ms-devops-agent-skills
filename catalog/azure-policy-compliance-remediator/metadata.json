@@ -1,0 +1,13 @@
+{
+  "name": "Azure Policy Compliance Remediator",
+  "description": "Trace Azure Policy noncompliance to authoritative evaluation details and propose approved remediation tasks or targeted configuration fixes.",
+  "category": "security",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "Azure Policy", "Bicep", "Terraform"],
+  "tags": ["azure", "policy", "compliance", "remediation"],
+  "level": "advanced",
+  "estimatedMinutes": 45,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

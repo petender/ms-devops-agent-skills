@@ -1,0 +1,13 @@
+{
+  "name": "AKS Upgrade Planner",
+  "description": "Plan an AKS upgrade using live supported versions, API compatibility, disruption budgets, add-on support, and surge network and quota headroom.",
+  "category": "k8s",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "AKS", "kubectl", "Helm"],
+  "tags": ["azure", "aks", "upgrade", "disruption-budget", "capacity"],
+  "level": "advanced",
+  "estimatedMinutes": 60,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

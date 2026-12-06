@@ -1,0 +1,13 @@
+{
+  "name": "Azure DevOps Failed Pipeline Investigator",
+  "description": "Correlate failed Azure DevOps runs, task logs, and source changes to isolate actionable causes and justify retries only for transient failures.",
+  "category": "ci",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure DevOps"],
+  "tags": ["azure-devops", "pipelines", "failure-analysis", "logs"],
+  "level": "intermediate",
+  "estimatedMinutes": 35,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

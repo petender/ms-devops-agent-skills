@@ -1,0 +1,13 @@
+{
+  "name": "GitHub Flaky Test Investigator",
+  "description": "Analyze repeated GitHub Actions test history and run attempts to distinguish intermittent failures from real regressions and propose verified fixes without removing required tests.",
+  "category": "ci",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["GitHub", "GitHub Actions", "GitHub CLI"],
+  "tags": ["github", "github-actions", "flaky-tests", "test-history"],
+  "level": "intermediate",
+  "estimatedMinutes": 45,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

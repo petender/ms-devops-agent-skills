@@ -1,0 +1,13 @@
+{
+  "name": "Azure Tag Ownership Reconciler",
+  "description": "Reconcile Azure ownership and cost-allocation tags against approved owner records, supported resource types, and explicit inheritance rules.",
+  "category": "finops",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["Azure", "Azure Policy", "Cost Management", "Azure DevOps", "GitHub"],
+  "tags": ["azure", "tags", "ownership", "cost-allocation", "governance"],
+  "level": "intermediate",
+  "estimatedMinutes": 40,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

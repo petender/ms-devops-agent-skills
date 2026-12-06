@@ -1,0 +1,13 @@
+{
+  "name": "GitHub CODEOWNERS Coverage Auditor",
+  "description": "Audit existing GitHub CODEOWNERS coverage and effective last-match ownership, including sensitive paths, invalid teams, and separate review-enforcement controls.",
+  "category": "security",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["GitHub", "GitHub CLI"],
+  "tags": ["github", "codeowners", "ownership", "reviews"],
+  "level": "intermediate",
+  "estimatedMinutes": 35,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}

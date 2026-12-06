@@ -1,0 +1,13 @@
+{
+  "name": "GitHub Dependency Update Campaign",
+  "description": "Coordinate existing Dependabot pull requests by compatibility, dependency order, security impact, and verified tests without bypassing review or auto-merge controls.",
+  "category": "security",
+  "platforms": ["GitHub Copilot", "Claude", "Copilot CLI", "Copilot Cloud Agent"],
+  "tools": ["GitHub", "Dependabot", "GitHub Actions", "GitHub CLI"],
+  "tags": ["github", "dependabot", "dependencies", "security-updates"],
+  "level": "advanced",
+  "estimatedMinutes": 60,
+  "collections": [],
+  "author": "DevOps Community",
+  "version": "1.0.0"
+}
